@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" role="img">
+  <defs>
+    <linearGradient id="after-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0E8DA"/><stop offset="1" stop-color="#E3D7C3"/>
+    </linearGradient>
+    <linearGradient id="after-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9B083"/><stop offset="1" stop-color="#A07C50"/>
+    </linearGradient>
+    <radialGradient id="after-glow" cx="50%" cy="35%" r="60%">
+      <stop offset="0" stop-color="#FFF4DD" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#FFF4DD" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFF4DD" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="after-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DCE7EC"/><stop offset="1" stop-color="#FFF4DD"/>
+    </linearGradient>
+    <linearGradient id="after-sheer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.12"/>
+    </linearGradient>
+    <radialGradient id="after-lamp" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#FFF4DD" stop-opacity="0.95"/><stop offset="100%" stop-color="#FFF4DD" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <rect width="1000" height="760" fill="url(#after-wall)"/>
+  <rect y="501.6" width="1000" height="258.4" fill="url(#after-floor)"/>
+  <!-- floor sheen -->
+  <ellipse cx="500" cy="643.72" rx="620" ry="129.2" fill="#FFF4DD" opacity="0.06"/>
+  <rect y="497.6" width="1000" height="4" fill="#523619" opacity="0.25"/>
+  <!-- ambient light pool -->
+  <rect width="1000" height="760" fill="url(#after-glow)"/>
+  
+  <rect x="60" y="121.60000000000001" width="300" height="273.59999999999997" rx="4" fill="url(#after-sky)"/>
+  <!-- distant trees / skyline hint -->
+  <ellipse cx="150" cy="340.48" rx="66" ry="49.24799999999999" fill="#4E6B4F" opacity="0.4"/>
+  <ellipse cx="258" cy="354.15999999999997" rx="78" ry="54.72" fill="#3A5139" opacity="0.35"/>
+  <!-- mullions -->
+  <line x1="210" y1="121.60000000000001" x2="210" y2="395.2" stroke="#E3D7C3" stroke-width="6"/>
+  <line x1="60" y1="258.4" x2="360" y2="258.4" stroke="#E3D7C3" stroke-width="6"/>
+  <rect x="60" y="121.60000000000001" width="300" height="273.59999999999997" rx="4" fill="none" stroke="#E3D7C3" stroke-width="10"/>
+  <!-- sheer curtains -->
+  <rect x="46" y="115.60000000000001" width="48" height="291.59999999999997" fill="url(#after-sheer)"/>
+  <rect x="326" y="115.60000000000001" width="48" height="291.59999999999997" fill="url(#after-sheer)"/>
+      <rect x="600" y="152" width="78.66666666666667" height="167.2" fill="#2A3749" opacity="0.9"/>
+       <rect x="600" y="152" width="78.66666666666667" height="167.2" fill="none" stroke="#C9A24B" stroke-width="3"/><rect x="690.6666666666666" y="152" width="78.66666666666667" height="167.2" fill="#C9A24B" opacity="0.9"/>
+       <rect x="690.6666666666666" y="152" width="78.66666666666667" height="167.2" fill="none" stroke="#C9A24B" stroke-width="3"/><rect x="781.3333333333334" y="152" width="78.66666666666667" height="167.2" fill="#2A3749" opacity="0.9"/>
+       <rect x="781.3333333333334" y="152" width="78.66666666666667" height="167.2" fill="none" stroke="#C9A24B" stroke-width="3"/>
+      
+  <line x1="700" y1="0" x2="700" y2="136.79999999999998" stroke="#A9853A" stroke-width="3"/>
+  <ellipse cx="700" cy="152.79999999999998" rx="16" ry="12.8" fill="#C9A24B"/>
+  <ellipse cx="700" cy="152.79999999999998" rx="30.4" ry="25.6" fill="url(#after-lamp)"/>
+      
+  <ellipse cx="900" cy="537.9" rx="44.1" ry="12.600000000000001" fill="#5A4A33" opacity="0.25"/>
+  <path d="M872.7 531.6 h 54.6 l -7.3500000000000005 42 h -39.9 Z" fill="#6E4B2E"/>
+  <path d="M900 468.6 q 42 -31.5 21 -94.5 q -31.5 42 -21 94.5 Z" fill="#4E6B4F" transform="rotate(-35 900 468.6)"/><path d="M900 468.6 q 42 -31.5 21 -94.5 q -31.5 42 -21 94.5 Z" fill="#4E6B4F" transform="rotate(-12 900 468.6)"/><path d="M900 468.6 q 42 -31.5 21 -94.5 q -31.5 42 -21 94.5 Z" fill="#4E6B4F" transform="rotate(12 900 468.6)"/><path d="M900 468.6 q 42 -31.5 21 -94.5 q -31.5 42 -21 94.5 Z" fill="#4E6B4F" transform="rotate(35 900 468.6)"/>
+  <path d="M900 468.6 q 10.5 -52.5 0 -126 q -10.5 73.5 0 126" fill="#3A5139"/>
+      
+  <rect x="117" y="301.6" width="6" height="230" fill="#A9853A"/>
+  <path d="M86 301.6 h 68 l -14 46 h -40 Z" fill="#C9A24B"/>
+  <ellipse cx="120" cy="331.6" rx="90" ry="90" fill="url(#after-lamp)"/>
+  <ellipse cx="120" cy="531.6" rx="20" ry="6" fill="#5A4A33" opacity="0.3"/>
+      <ellipse cx="500" cy="617.88" rx="400" ry="104" fill="#C9A24B" opacity="0.10"/>
+          <ellipse cx="500" cy="617.88" rx="320" ry="80" fill="none" stroke="#C9A24B" stroke-width="2" opacity="0.25"/>
+      
+  <ellipse cx="500" cy="572.448" rx="300" ry="22" fill="#5A4A33" opacity="0.22"/>
+  <rect x="250" y="388.448" width="500" height="170" rx="22" fill="#2A3749"/>
+  <rect x="260" y="362.448" width="480" height="102" rx="20" fill="#36465B"/>
+  <rect x="268" y="394.448" width="220" height="85" rx="14" fill="#36465B"/>
+  <rect x="506" y="394.448" width="220" height="85" rx="14" fill="#36465B"/>
+  <rect x="244" y="382.448" width="34" height="176" rx="16" fill="#2A3749"/>
+  <rect x="722" y="382.448" width="34" height="176" rx="16" fill="#2A3749"/>
+  <rect x="290" y="370.448" width="64" height="56" rx="12" fill="#C9A24B" transform="rotate(-8 322 398.448)"/>
+  <rect x="646" y="370.448" width="64" height="56" rx="12" fill="#B98A5A" transform="rotate(8 678 398.448)"/>
+  <rect x="272" y="558.448" width="12" height="20" fill="#523619"/>
+  <rect x="716" y="558.448" width="12" height="20" fill="#523619"/>
+      
+  <ellipse cx="500" cy="640.8" rx="120" ry="20" fill="#5A4A33" opacity="0.2"/>
+  <rect x="390" y="622.8" width="220" height="16" rx="6" fill="#6E4B2E"/>
+  <rect x="400" y="638.8" width="10" height="34" fill="#523619"/>
+  <rect x="590" y="638.8" width="10" height="34" fill="#523619"/>
+  <rect x="430" y="604.8" width="40" height="18" fill="#C9A24B" opacity="0.85"/>
+  <path d="M540 622.8 q 10 -34 26 0 Z" fill="#4E6B4F"/>
+  <!-- soft corner vignette -->
+  <rect width="1000" height="760" fill="#000" opacity="0.05"/>
+</svg>

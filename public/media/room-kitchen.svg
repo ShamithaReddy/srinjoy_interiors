@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img">
+  <defs>
+    <linearGradient id="room-kitchen-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8EAE0"/><stop offset="1" stop-color="#D6DBCA"/>
+    </linearGradient>
+    <linearGradient id="room-kitchen-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BBA988"/><stop offset="1" stop-color="#94835F"/>
+    </linearGradient>
+    <radialGradient id="room-kitchen-glow" cx="50%" cy="35%" r="60%">
+      <stop offset="0" stop-color="#F4F0DD" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#F4F0DD" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F4F0DD" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="room-kitchen-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DDE7E2"/><stop offset="1" stop-color="#F4F0DD"/>
+    </linearGradient>
+    <linearGradient id="room-kitchen-sheer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.12"/>
+    </linearGradient>
+    <radialGradient id="room-kitchen-lamp" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#F4F0DD" stop-opacity="0.95"/><stop offset="100%" stop-color="#F4F0DD" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <rect width="1200" height="900" fill="url(#room-kitchen-wall)"/>
+  <rect y="594" width="1200" height="306" fill="url(#room-kitchen-floor)"/>
+  <!-- floor sheen -->
+  <ellipse cx="600" cy="762.3" rx="744" ry="153" fill="#F4F0DD" opacity="0.06"/>
+  <rect y="590" width="1200" height="4" fill="#5A4026" opacity="0.25"/>
+  <!-- ambient light pool -->
+  <rect width="1200" height="900" fill="url(#room-kitchen-glow)"/>
+  
+  <rect x="792" y="126.00000000000001" width="336.00000000000006" height="360" rx="4" fill="url(#room-kitchen-sky)"/>
+  <!-- distant trees / skyline hint -->
+  <ellipse cx="892.8" cy="414" rx="73.92000000000002" ry="64.8" fill="#5C7350" opacity="0.4"/>
+  <ellipse cx="1013.76" cy="432" rx="87.36000000000001" ry="72" fill="#445539" opacity="0.35"/>
+  <!-- mullions -->
+  <line x1="960" y1="126.00000000000001" x2="960" y2="486" stroke="#D6DBCA" stroke-width="6"/>
+  <line x1="792" y1="306" x2="1128" y2="306" stroke="#D6DBCA" stroke-width="6"/>
+  <rect x="792" y="126.00000000000001" width="336.00000000000006" height="360" rx="4" fill="none" stroke="#D6DBCA" stroke-width="10"/>
+  <!-- sheer curtains -->
+  <rect x="778" y="120.00000000000001" width="53.76000000000001" height="378" fill="url(#room-kitchen-sheer)"/>
+  <rect x="1088.24" y="120.00000000000001" width="53.76000000000001" height="378" fill="url(#room-kitchen-sheer)"/>
+      
+  <line x1="510" y1="0" x2="510" y2="198" stroke="#A9853A" stroke-width="3"/>
+  <ellipse cx="510" cy="214" rx="16" ry="12.8" fill="#C9A24B"/>
+  <ellipse cx="510" cy="214" rx="30.4" ry="25.6" fill="url(#room-kitchen-lamp)"/> 
+  <line x1="690" y1="0" x2="690" y2="198" stroke="#A9853A" stroke-width="3"/>
+  <ellipse cx="690" cy="214" rx="16" ry="12.8" fill="#C9A24B"/>
+  <ellipse cx="690" cy="214" rx="30.4" ry="25.6" fill="url(#room-kitchen-lamp)"/>
+      <!-- tall cabinetry -->
+      <rect x="72" y="306" width="360" height="288" fill="#5C6A4E"/>
+      <rect x="72" y="306" width="360" height="288" fill="none" stroke="#5A4026" stroke-width="2"/>
+      <line x1="252" y1="306" x2="252" y2="594" stroke="#5A4026" stroke-width="2"/>
+      <rect x="222" y="396" width="8" height="40" fill="#C9A24B"/>
+      <rect x="270" y="396" width="8" height="40" fill="#C9A24B"/>
+      <!-- island -->
+      <ellipse cx="600" cy="807.8" rx="336.00000000000006" ry="20" fill="#6E6B52" opacity="0.18"/>
+      <rect x="288" y="685.8" width="624" height="108" rx="6" fill="#7A5A38"/>
+      <rect x="288" y="671.8" width="624" height="16" rx="4" fill="#F4F0DD" opacity="0.85"/>
+      <path d="M792 685.8 q 12 -40 28 0 Z" fill="#5C7350"/>
+      
+  <ellipse cx="1080" cy="628.8" rx="33.6" ry="9.600000000000001" fill="#6E6B52" opacity="0.25"/>
+  <path d="M1059.2 624 h 41.6 l -5.6000000000000005 32 h -30.400000000000002 Z" fill="#7A5A38"/>
+  <path d="M1080 576 q 32 -24 16 -72 q -24 32 -16 72 Z" fill="#5C7350" transform="rotate(-35 1080 576)"/><path d="M1080 576 q 32 -24 16 -72 q -24 32 -16 72 Z" fill="#5C7350" transform="rotate(-12 1080 576)"/><path d="M1080 576 q 32 -24 16 -72 q -24 32 -16 72 Z" fill="#5C7350" transform="rotate(12 1080 576)"/><path d="M1080 576 q 32 -24 16 -72 q -24 32 -16 72 Z" fill="#5C7350" transform="rotate(35 1080 576)"/>
+  <path d="M1080 576 q 8 -40 0 -96 q -8 56 0 96" fill="#445539"/>
+  <!-- soft corner vignette -->
+  <rect width="1200" height="900" fill="#000" opacity="0.05"/>
+</svg>

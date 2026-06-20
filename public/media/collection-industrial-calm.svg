@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1320" role="img">
+  <defs>
+    <linearGradient id="collection-industrial-calm-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1B2C44"/><stop offset="1" stop-color="#12203A"/>
+    </linearGradient>
+    <linearGradient id="collection-industrial-calm-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2C2014"/><stop offset="1" stop-color="#160F08"/>
+    </linearGradient>
+    <radialGradient id="collection-industrial-calm-glow" cx="50%" cy="35%" r="60%">
+      <stop offset="0" stop-color="#E7C68C" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#E7C68C" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#E7C68C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="collection-industrial-calm-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A9C0D2"/><stop offset="1" stop-color="#E7C68C"/>
+    </linearGradient>
+    <linearGradient id="collection-industrial-calm-sheer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.12"/>
+    </linearGradient>
+    <radialGradient id="collection-industrial-calm-lamp" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#E7C68C" stop-opacity="0.95"/><stop offset="100%" stop-color="#E7C68C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <rect width="1100" height="1320" fill="url(#collection-industrial-calm-wall)"/>
+  <rect y="871.2" width="1100" height="448.79999999999995" fill="url(#collection-industrial-calm-floor)"/>
+  <!-- floor sheen -->
+  <ellipse cx="550" cy="1118.04" rx="682" ry="224.39999999999998" fill="#E7C68C" opacity="0.06"/>
+  <rect y="867.2" width="1100" height="4" fill="#241509" opacity="0.25"/>
+  <!-- ambient light pool -->
+  <rect width="1100" height="1320" fill="url(#collection-industrial-calm-glow)"/>
+  
+  <rect x="726" y="184.8" width="308.00000000000006" height="528" rx="4" fill="url(#collection-industrial-calm-sky)"/>
+  <!-- distant trees / skyline hint -->
+  <ellipse cx="818.4" cy="607.2" rx="67.76000000000002" ry="95.03999999999999" fill="#3E5A45" opacity="0.4"/>
+  <ellipse cx="929.2800000000001" cy="633.6" rx="80.08000000000001" ry="105.60000000000001" fill="#2C4232" opacity="0.35"/>
+  <!-- mullions -->
+  <line x1="880" y1="184.8" x2="880" y2="712.8" stroke="#12203A" stroke-width="6"/>
+  <line x1="726" y1="448.8" x2="1034" y2="448.8" stroke="#12203A" stroke-width="6"/>
+  <rect x="726" y="184.8" width="308.00000000000006" height="528" rx="4" fill="none" stroke="#12203A" stroke-width="10"/>
+  <!-- sheer curtains -->
+  <rect x="712" y="178.8" width="49.28000000000001" height="546" fill="url(#collection-industrial-calm-sheer)"/>
+  <rect x="998.72" y="178.8" width="49.28000000000001" height="546" fill="url(#collection-industrial-calm-sheer)"/>
+      
+  <line x1="440" y1="0" x2="440" y2="290.4" stroke="#A07F36" stroke-width="3"/>
+  <ellipse cx="440" cy="306.4" rx="16" ry="12.8" fill="#CBA453"/>
+  <ellipse cx="440" cy="306.4" rx="30.4" ry="25.6" fill="url(#collection-industrial-calm-lamp)"/>
+      <rect x="484" y="211.20000000000002" width="87.33333333333333" height="316.8" fill="#C9A24B" opacity="0.9"/>
+       <rect x="484" y="211.20000000000002" width="87.33333333333333" height="316.8" fill="none" stroke="#CBA453" stroke-width="3"/><rect x="583.3333333333334" y="211.20000000000002" width="87.33333333333333" height="316.8" fill="#22456A" opacity="0.9"/>
+       <rect x="583.3333333333334" y="211.20000000000002" width="87.33333333333333" height="316.8" fill="none" stroke="#CBA453" stroke-width="3"/><rect x="682.6666666666666" y="211.20000000000002" width="87.33333333333333" height="316.8" fill="#C9A24B" opacity="0.9"/>
+       <rect x="682.6666666666666" y="211.20000000000002" width="87.33333333333333" height="316.8" fill="none" stroke="#CBA453" stroke-width="3"/>
+      <!-- console / shelving -->
+      <rect x="88" y="422.40000000000003" width="176" height="448.8" fill="#0A1422"/>
+      <line x1="88" y1="580.8000000000001" x2="264" y2="580.8000000000001" stroke="#CBA453" stroke-width="2" opacity="0.6"/>
+      <line x1="88" y1="739.2" x2="264" y2="739.2" stroke="#CBA453" stroke-width="2" opacity="0.6"/>
+      <ellipse cx="704" cy="877.2" rx="120" ry="16" fill="#0A1422" opacity="0.18"/>
+      <rect x="572" y="827.2" width="264" height="44" rx="6" fill="#3A2718"/>
+      
+  <ellipse cx="1012" cy="907.2" rx="42" ry="12" fill="#0A1422" opacity="0.25"/>
+  <path d="M986 901.2 h 52 l -7 40 h -38 Z" fill="#3A2718"/>
+  <path d="M1012 841.2 q 40 -30 20 -90 q -30 40 -20 90 Z" fill="#3E5A45" transform="rotate(-35 1012 841.2)"/><path d="M1012 841.2 q 40 -30 20 -90 q -30 40 -20 90 Z" fill="#3E5A45" transform="rotate(-12 1012 841.2)"/><path d="M1012 841.2 q 40 -30 20 -90 q -30 40 -20 90 Z" fill="#3E5A45" transform="rotate(12 1012 841.2)"/><path d="M1012 841.2 q 40 -30 20 -90 q -30 40 -20 90 Z" fill="#3E5A45" transform="rotate(35 1012 841.2)"/>
+  <path d="M1012 841.2 q 10 -50 0 -120 q -10 70 0 120" fill="#2C4232"/>
+      
+  <rect x="525" y="671.2" width="6" height="230" fill="#A07F36"/>
+  <path d="M494 671.2 h 68 l -14 46 h -40 Z" fill="#CBA453"/>
+  <ellipse cx="528" cy="701.2" rx="90" ry="90" fill="url(#collection-industrial-calm-lamp)"/>
+  <ellipse cx="528" cy="901.2" rx="20" ry="6" fill="#0A1422" opacity="0.3"/>
+      <ellipse cx="605" cy="1095.6" rx="330" ry="85.8" fill="#CBA453" opacity="0.10"/>
+          <ellipse cx="605" cy="1095.6" rx="264" ry="66" fill="none" stroke="#CBA453" stroke-width="2" opacity="0.25"/>
+  <!-- soft corner vignette -->
+  <rect width="1100" height="1320" fill="#000" opacity="0.05"/>
+</svg>

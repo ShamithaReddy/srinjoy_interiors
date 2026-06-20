@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Srinjoy Interiors emblem">
+  <title>Srinjoy Interiors</title>
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EBD9A8"/>
+      <stop offset="0.5" stop-color="#C9A24B"/>
+      <stop offset="1" stop-color="#B68B36"/>
+    </linearGradient>
+  </defs>
+  <!-- Navy rounded-square field -->
+  <rect width="512" height="512" rx="116" fill="#14233A"/>
+  <rect x="6" y="6" width="500" height="500" rx="112" fill="none" stroke="#C9A24B" stroke-opacity="0.28" stroke-width="3"/>
+  <!-- Emblem ring -->
+  <circle cx="256" cy="248" r="150" fill="none" stroke="url(#brass)" stroke-width="9"/>
+  <!-- Evolving rooflines: three ascending peaks (homes that grow with you) -->
+  <g fill="none" stroke="url(#brass)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 312 L256 196 L362 312" stroke-width="15"/>
+    <path d="M188 312 L256 238 L324 312" stroke-width="11" stroke-opacity="0.85"/>
+    <path d="M222 312 L256 276 L290 312" stroke-width="8" stroke-opacity="0.7"/>
+  </g>
+  <!-- Baseline / threshold -->
+  <line x1="150" y1="322" x2="362" y2="322" stroke="url(#brass)" stroke-width="7" stroke-linecap="round"/>
+  <!-- Keystone dot -->
+  <circle cx="256" cy="196" r="9" fill="url(#brass)"/>
+</svg>

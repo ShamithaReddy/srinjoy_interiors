@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" role="img">
+  <defs>
+    <linearGradient id="before-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0E8DA"/><stop offset="1" stop-color="#E3D7C3"/>
+    </linearGradient>
+    <linearGradient id="before-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9B083"/><stop offset="1" stop-color="#A07C50"/>
+    </linearGradient>
+    <radialGradient id="before-glow" cx="50%" cy="35%" r="60%">
+      <stop offset="0" stop-color="#EDE7DB" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#EDE7DB" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#EDE7DB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="before-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DCE7EC"/><stop offset="1" stop-color="#EDE7DB"/>
+    </linearGradient>
+    <linearGradient id="before-sheer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.12"/>
+    </linearGradient>
+    <radialGradient id="before-lamp" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#EDE7DB" stop-opacity="0.95"/><stop offset="100%" stop-color="#EDE7DB" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <rect width="1000" height="760" fill="url(#before-wall)"/>
+  <rect y="501.6" width="1000" height="258.4" fill="url(#before-floor)"/>
+  <!-- floor sheen -->
+  <ellipse cx="500" cy="643.72" rx="620" ry="129.2" fill="#EDE7DB" opacity="0.06"/>
+  <rect y="497.6" width="1000" height="4" fill="#B3A88F" opacity="0.25"/>
+  <!-- ambient light pool -->
+  <rect width="1000" height="760" fill="url(#before-glow)"/>
+  
+  <rect x="660" y="106.4" width="280" height="304" rx="4" fill="url(#before-sky)"/>
+  <!-- distant trees / skyline hint -->
+  <ellipse cx="744" cy="349.6" rx="61.6" ry="54.72" fill="#BBB39B" opacity="0.4"/>
+  <ellipse cx="844.8" cy="364.79999999999995" rx="72.8" ry="60.800000000000004" fill="#ABA288" opacity="0.35"/>
+  <!-- mullions -->
+  <line x1="800" y1="106.4" x2="800" y2="410.4" stroke="#E3D7C3" stroke-width="6"/>
+  <line x1="660" y1="258.4" x2="940" y2="258.4" stroke="#E3D7C3" stroke-width="6"/>
+  <rect x="660" y="106.4" width="280" height="304" rx="4" fill="none" stroke="#E3D7C3" stroke-width="10"/>
+  <!-- sheer curtains -->
+  <rect x="646" y="100.4" width="44.800000000000004" height="322" fill="url(#before-sheer)"/>
+  <rect x="909.2" y="100.4" width="44.800000000000004" height="322" fill="url(#before-sheer)"/>
+      
+  <line x1="400" y1="0" x2="400" y2="167.2" stroke="#A9853A" stroke-width="3"/>
+  <ellipse cx="400" cy="183.2" rx="16" ry="12.8" fill="#C7BBA3"/>
+  <ellipse cx="400" cy="183.2" rx="30.4" ry="25.6" fill="url(#before-lamp)"/>
+      <rect x="440" y="121.60000000000001" width="78.66666666666667" height="182.4" fill="#2A3749" opacity="0.9"/>
+       <rect x="440" y="121.60000000000001" width="78.66666666666667" height="182.4" fill="none" stroke="#C7BBA3" stroke-width="3"/><rect x="530.6666666666666" y="121.60000000000001" width="78.66666666666667" height="182.4" fill="#C9A24B" opacity="0.9"/>
+       <rect x="530.6666666666666" y="121.60000000000001" width="78.66666666666667" height="182.4" fill="none" stroke="#C7BBA3" stroke-width="3"/><rect x="621.3333333333334" y="121.60000000000001" width="78.66666666666667" height="182.4" fill="#2A3749" opacity="0.9"/>
+       <rect x="621.3333333333334" y="121.60000000000001" width="78.66666666666667" height="182.4" fill="none" stroke="#C7BBA3" stroke-width="3"/>
+      <!-- console / shelving -->
+      <rect x="80" y="243.2" width="160" height="258.40000000000003" fill="#C2B6A1"/>
+      <line x1="80" y1="334.40000000000003" x2="240" y2="334.40000000000003" stroke="#C7BBA3" stroke-width="2" opacity="0.6"/>
+      <line x1="80" y1="425.6" x2="240" y2="425.6" stroke="#C7BBA3" stroke-width="2" opacity="0.6"/>
+      <ellipse cx="640" cy="507.6" rx="120" ry="16" fill="#5A4A33" opacity="0.18"/>
+      <rect x="520" y="457.6" width="240" height="44" rx="6" fill="#C2B6A1"/>
+      
+  <ellipse cx="920" cy="537.6" rx="42" ry="12" fill="#5A4A33" opacity="0.25"/>
+  <path d="M894 531.6 h 52 l -7 40 h -38 Z" fill="#C2B6A1"/>
+  <path d="M920 471.6 q 40 -30 20 -90 q -30 40 -20 90 Z" fill="#BBB39B" transform="rotate(-35 920 471.6)"/><path d="M920 471.6 q 40 -30 20 -90 q -30 40 -20 90 Z" fill="#BBB39B" transform="rotate(-12 920 471.6)"/><path d="M920 471.6 q 40 -30 20 -90 q -30 40 -20 90 Z" fill="#BBB39B" transform="rotate(12 920 471.6)"/><path d="M920 471.6 q 40 -30 20 -90 q -30 40 -20 90 Z" fill="#BBB39B" transform="rotate(35 920 471.6)"/>
+  <path d="M920 471.6 q 10 -50 0 -120 q -10 70 0 120" fill="#ABA288"/>
+      
+  <rect x="477" y="301.6" width="6" height="230" fill="#A9853A"/>
+  <path d="M446 301.6 h 68 l -14 46 h -40 Z" fill="#C7BBA3"/>
+  <ellipse cx="480" cy="331.6" rx="90" ry="90" fill="url(#before-lamp)"/>
+  <ellipse cx="480" cy="531.6" rx="20" ry="6" fill="#5A4A33" opacity="0.3"/>
+      <ellipse cx="550" cy="630.8" rx="300" ry="78" fill="#C7BBA3" opacity="0.10"/>
+          <ellipse cx="550" cy="630.8" rx="240" ry="60" fill="none" stroke="#C7BBA3" stroke-width="2" opacity="0.25"/>
+  <!-- soft corner vignette -->
+  <rect width="1000" height="760" fill="#000" opacity="0.05"/>
+</svg>

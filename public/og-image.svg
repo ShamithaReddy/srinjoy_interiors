@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Srinjoy Interiors">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E3251"/>
+      <stop offset="1" stop-color="#0E1A2B"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EBD9A8"/>
+      <stop offset="0.55" stop-color="#C9A24B"/>
+      <stop offset="1" stop-color="#B68B36"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- subtle floor glow -->
+  <ellipse cx="850" cy="560" rx="520" ry="120" fill="#C9A24B" opacity="0.10"/>
+  <!-- Emblem -->
+  <g transform="translate(150,180) scale(0.52)">
+    <circle cx="256" cy="248" r="150" fill="none" stroke="url(#brass)" stroke-width="9"/>
+    <g fill="none" stroke="url(#brass)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M150 312 L256 196 L362 312" stroke-width="15"/>
+      <path d="M188 312 L256 238 L324 312" stroke-width="11" stroke-opacity="0.85"/>
+      <path d="M222 312 L256 276 L290 312" stroke-width="8" stroke-opacity="0.7"/>
+    </g>
+    <line x1="150" y1="322" x2="362" y2="322" stroke="url(#brass)" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="256" cy="196" r="9" fill="url(#brass)"/>
+  </g>
+  <text x="430" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="78" fill="#F6F1E7" letter-spacing="1">Srinjoy</text>
+  <text x="432" y="370" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#C9A24B" letter-spacing="6">INTERIORS</text>
+  <text x="434" y="430" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#D9CFC0" letter-spacing="1">Designing homes that grow with you</text>
+</svg>

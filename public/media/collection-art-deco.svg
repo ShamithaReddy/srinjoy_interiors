@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1320" role="img">
+  <defs>
+    <linearGradient id="collection-art-deco-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#173028"/><stop offset="1" stop-color="#0E2019"/>
+    </linearGradient>
+    <linearGradient id="collection-art-deco-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#211C18"/><stop offset="1" stop-color="#0E0C0A"/>
+    </linearGradient>
+    <radialGradient id="collection-art-deco-glow" cx="50%" cy="35%" r="60%">
+      <stop offset="0" stop-color="#E8CF92" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#E8CF92" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#E8CF92" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="collection-art-deco-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E4250"/><stop offset="1" stop-color="#E8CF92"/>
+    </linearGradient>
+    <linearGradient id="collection-art-deco-sheer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.12"/>
+    </linearGradient>
+    <radialGradient id="collection-art-deco-lamp" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#E8CF92" stop-opacity="0.95"/><stop offset="100%" stop-color="#E8CF92" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <rect width="1100" height="1320" fill="url(#collection-art-deco-wall)"/>
+  <rect y="871.2" width="1100" height="448.79999999999995" fill="url(#collection-art-deco-floor)"/>
+  <!-- floor sheen -->
+  <ellipse cx="550" cy="1118.04" rx="682" ry="224.39999999999998" fill="#E8CF92" opacity="0.06"/>
+  <rect y="867.2" width="1100" height="4" fill="#22160C" opacity="0.25"/>
+  <!-- ambient light pool -->
+  <rect width="1100" height="1320" fill="url(#collection-art-deco-glow)"/>
+  
+  <rect x="726" y="184.8" width="308.00000000000006" height="528" rx="4" fill="url(#collection-art-deco-sky)"/>
+  <!-- distant trees / skyline hint -->
+  <ellipse cx="818.4" cy="607.2" rx="67.76000000000002" ry="95.03999999999999" fill="#1E5C5A" opacity="0.4"/>
+  <ellipse cx="929.2800000000001" cy="633.6" rx="80.08000000000001" ry="105.60000000000001" fill="#15403E" opacity="0.35"/>
+  <!-- mullions -->
+  <line x1="880" y1="184.8" x2="880" y2="712.8" stroke="#0E2019" stroke-width="6"/>
+  <line x1="726" y1="448.8" x2="1034" y2="448.8" stroke="#0E2019" stroke-width="6"/>
+  <rect x="726" y="184.8" width="308.00000000000006" height="528" rx="4" fill="none" stroke="#0E2019" stroke-width="10"/>
+  <!-- sheer curtains -->
+  <rect x="712" y="178.8" width="49.28000000000001" height="546" fill="url(#collection-art-deco-sheer)"/>
+  <rect x="998.72" y="178.8" width="49.28000000000001" height="546" fill="url(#collection-art-deco-sheer)"/>
+      
+  <line x1="550" y1="0" x2="550" y2="211.20000000000002" stroke="#A9853A" stroke-width="3"/>
+  <ellipse cx="550" cy="237.20000000000002" rx="26" ry="20.8" fill="#D4AF5A"/>
+  <ellipse cx="550" cy="237.20000000000002" rx="49.4" ry="41.6" fill="url(#collection-art-deco-lamp)"/>
+      <rect x="88" y="264" width="58" height="290.4" fill="#D4AF5A" opacity="0.9"/>
+       <rect x="88" y="264" width="58" height="290.4" fill="none" stroke="#D4AF5A" stroke-width="3"/><rect x="158" y="264" width="58" height="290.4" fill="#123A38" opacity="0.9"/>
+       <rect x="158" y="264" width="58" height="290.4" fill="none" stroke="#D4AF5A" stroke-width="3"/><rect x="228" y="264" width="58" height="290.4" fill="#D4AF5A" opacity="0.9"/>
+       <rect x="228" y="264" width="58" height="290.4" fill="none" stroke="#D4AF5A" stroke-width="3"/>
+      <ellipse cx="550" cy="1136.784" rx="440" ry="114.4" fill="#D4AF5A" opacity="0.10"/>
+          <ellipse cx="550" cy="1136.784" rx="352" ry="88" fill="none" stroke="#D4AF5A" stroke-width="2" opacity="0.25"/>
+      <rect x="326" y="767.184" width="52" height="184.8" rx="10" fill="#123A38"/>
+       <rect x="326" y="687.984" width="52" height="105.60000000000001" rx="10" fill="#0C2A29"/><rect x="458" y="767.184" width="52" height="184.8" rx="10" fill="#123A38"/>
+       <rect x="458" y="687.984" width="52" height="105.60000000000001" rx="10" fill="#0C2A29"/><rect x="590" y="767.184" width="52" height="184.8" rx="10" fill="#123A38"/>
+       <rect x="590" y="687.984" width="52" height="105.60000000000001" rx="10" fill="#0C2A29"/><rect x="722" y="767.184" width="52" height="184.8" rx="10" fill="#123A38"/>
+       <rect x="722" y="687.984" width="52" height="105.60000000000001" rx="10" fill="#0C2A29"/>
+      <ellipse cx="550" cy="969.984" rx="330" ry="22" fill="#0C2A29" opacity="0.2"/>
+      <rect x="253" y="939.984" width="594" height="22" rx="6" fill="#3A2A1A"/>
+      <rect x="308" y="961.984" width="14" height="184.8" fill="#22160C"/>
+      <rect x="778" y="961.984" width="14" height="184.8" fill="#22160C"/>
+      <path d="M534 939.984 q 16 -46 32 0 Z" fill="#1E5C5A"/>
+      <rect x="600" y="921.984" width="40" height="18" fill="#D4AF5A" opacity="0.85"/>
+  <!-- soft corner vignette -->
+  <rect width="1100" height="1320" fill="#000" opacity="0.05"/>
+</svg>

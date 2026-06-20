@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ease-brand: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-ivory text-ink font-sans antialiased;
+    letter-spacing: 0.005em;
+  }
+
+  /* Luxury display type: lighter weight, tight tracking, balanced wrapping */
+  h1, h2, h3, h4 {
+    @apply font-display text-navy;
+    font-weight: 400;
+    text-wrap: balance;
+  }
+
+  p { text-wrap: pretty; }
+
+  /* Accessible focus ring: visible for keyboard users on every interactive element */
+  :where(a, button, input, select, textarea, [tabindex]):focus-visible {
+    outline: 2px solid theme("colors.brass.DEFAULT");
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+
+  ::selection {
+    background: theme("colors.brass.DEFAULT");
+    color: theme("colors.navy.900");
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-container px-5 sm:px-8 lg:px-12;
+  }
+
+  /* More generous vertical rhythm — space is the clearest signal of luxury */
+  .section-y {
+    @apply py-20 sm:py-28 lg:py-36;
+  }
+
+  /* Uppercase eyebrow label with an editorial leading hairline */
+  .eyebrow {
+    @apply inline-flex items-center gap-3 text-[0.7rem] font-semibold uppercase text-brass-600
+           before:h-px before:w-8 before:bg-brass-600/60 before:content-[''];
+    letter-spacing: 0.26em;
+  }
+
+  /* Italic serif accent for a single highlighted word in a headline */
+  .accent-italic {
+    @apply font-display italic text-brass-400;
+    font-weight: 300;
+  }
+
+  /* ---- Buttons: minimal, rectangular, letter-spaced, with a hover sweep ---- */
+  .btn {
+    @apply relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-sm
+           px-8 py-4 text-[0.7rem] font-semibold uppercase tracking-[0.18em]
+           transition-colors duration-500 ease-brand focus:outline-none;
+  }
+  .btn-primary {
+    @apply btn bg-brass text-navy-900 hover:bg-brass-400;
+  }
+  .btn-dark {
+    @apply btn bg-navy text-ivory hover:bg-navy-700;
+  }
+  /* Outline that fills from the bottom on hover */
+  .btn-outline {
+    @apply btn border border-navy/30 text-navy hover:border-navy hover:bg-navy hover:text-ivory;
+  }
+  .btn-ghost-light {
+    @apply btn border border-ivory/40 text-ivory hover:bg-ivory hover:text-navy;
+  }
+  /* Text-only link button with an arrow that slides on hover */
+  .btn-link {
+    @apply group inline-flex items-center gap-2 text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-navy;
+  }
+
+  /* ---- Surfaces: flat, hairline-bordered (luxury avoids heavy drop shadows) ---- */
+  .card {
+    @apply rounded-sm bg-white ring-1 ring-navy/10;
+  }
+
+  /* Interactive tile: a restrained rise + warm hairline on hover */
+  .lift {
+    @apply rounded-sm ring-1 ring-navy/10 transition-all duration-700 ease-brand
+           hover:-translate-y-1 hover:ring-brass/40 hover:shadow-[0_24px_60px_-30px_rgba(20,35,58,0.35)];
+  }
+
+  /* Thin gold hairline divider */
+  .rule {
+    @apply h-px w-full bg-gradient-to-r from-transparent via-navy/15 to-transparent;
+  }
+
+  /* Framed image: subtle inset border for an editorial, gallery feel */
+  .frame {
+    @apply relative overflow-hidden rounded-sm;
+  }
+  .frame::after {
+    @apply pointer-events-none absolute inset-3 rounded-sm border border-ivory/30 content-[''];
+  }
+
+  /* Animated underline */
+  .link-underline {
+    @apply relative inline-block after:absolute after:-bottom-0.5 after:left-0 after:h-px after:w-0
+           after:bg-current after:transition-all after:duration-500 hover:after:w-full;
+  }
+}
+
+/* Faint film grain over the whole page — a tactile, premium texture */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::after { display: none; }
+}
